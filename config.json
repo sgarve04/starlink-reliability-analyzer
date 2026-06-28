@@ -1,0 +1,5 @@
+{
+  "metrics": ["FPY", "Voltage_Dist", "Throughput", "Temperature_Drift", "Defect_Rate"],
+  "output_folder": "reports",
+  "data_source": "starlink_data/*.csv"
+}
